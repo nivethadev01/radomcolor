@@ -1,0 +1,152 @@
+/* Reset default margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling - centers content and sets initial background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    /* Smooth transition when background color changes */
+    transition: background-color 0.5s ease;
+}
+
+/* Main container styling */
+.container {
+    background-color: white;
+    padding: 40px 50px;
+    border-radius: 20px;
+    /* Shadow effect for depth */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    max-width: 450px;
+    width: 90%;
+}
+
+/* Heading styling */
+h1 {
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+/* Color display section */
+.color-display {
+    margin-bottom: 30px;
+}
+
+.color-display p {
+    color: #666;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+/* The box that shows the hex color code */
+.color-code {
+    background-color: #f8f9fa;
+    color: #333;
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 12px;
+    /* Border and shadow for stylish look */
+    border: 2px solid #e0e0e0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    letter-spacing: 2px;
+    font-family: 'Courier New', monospace;
+}
+
+/* Button container */
+.button-container {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Button styling */
+.btn {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    /* Smooth transition for hover effect */
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(76, 175, 80, 0.3);
+}
+
+/* Hover effect for buttons */
+.btn:hover {
+    background-color: #45a049;
+    /* Lift effect on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(76, 175, 80, 0.4);
+}
+
+/* Active/click effect for buttons */
+.btn:active {
+    transform: translateY(0);
+}
+
+/* Copy button specific styling */
+.copy-btn {
+    background-color: #2196F3;
+    box-shadow: 0 4px 10px rgba(33, 150, 243, 0.3);
+}
+
+.copy-btn:hover {
+    background-color: #0b7dda;
+    box-shadow: 0 6px 15px rgba(33, 150, 243, 0.4);
+}
+
+/* Copy success message styling */
+.copy-message {
+    margin-top: 20px;
+    color: #4CAF50;
+    font-weight: 600;
+    /* Hidden by default */
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Show message class */
+.copy-message.show {
+    opacity: 1;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 500px) {
+    .container {
+        padding: 30px 25px;
+    }
+    
+    h1 {
+        font-size: 1.5rem;
+    }
+    
+    .color-code {
+        font-size: 1.2rem;
+        padding: 15px;
+    }
+    
+    .btn {
+        padding: 12px 25px;
+        font-size: 0.9rem;
+        width: 100%;
+    }
+    
+    .button-container {
+        flex-direction: column;
+    }
+}

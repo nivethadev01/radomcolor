@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main container that holds all content -->
+    <div class="container">
+        <!-- Main heading -->
+        <h1>Background Color Changer</h1>
+        
+        <!-- Box that displays the current color code -->
+        <div class="color-display">
+            <p>Current Color:</p>
+            <div class="color-code" id="colorCode">#ffffff</div>
+        </div>
+        
+        <!-- Button container for both buttons -->
+        <div class="button-container">
+            <!-- Button to change the background color -->
+            <button class="btn" id="changeColorBtn">Change Color</button>
+            
+            <!-- Button to copy color code to clipboard -->
+            <button class="btn copy-btn" id="copyColorBtn">Copy Color</button>
+        </div>
+        
+        <!-- Message that appears when color is copied -->
+        <div class="copy-message" id="copyMessage">Color copied to clipboard!</div>
+    </div>
+    
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
